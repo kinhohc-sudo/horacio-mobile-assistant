@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.RECORD_AUDIO" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_MICROPHONE" />
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+    <application
+        android:allowBackup="false"
+        android:icon="@mipmap/horacio_launcher"
+        android:roundIcon="@mipmap/horacio_launcher_round"
+        android:label="Horácio"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.Horacio">
+        <service android:name=".HoracioVoiceService" android:label="Horácio — voz ativa" android:exported="false" android:foregroundServiceType="microphone" />
+        <activity android:name=".XiaoZhiVoiceActivity" android:label="Horácio — controles de voz" android:exported="false" />
+        <activity
+            android:name=".XiaoZhiChatActivity"
+            android:exported="true"
+            android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+    </application>
+</manifest>
+

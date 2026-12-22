@@ -1,0 +1,11 @@
+HORACIO_CLIENT_TOKEN=replace-with-a-random-secret-at-least-24-characters
+# Optional Mwmbl account key. Omit for the anonymous no-key tier.
+MWMBL_API_KEY=optional-mwmbl-api-key
+TAVILY_API_KEY=store-your-horacio-owned-provider-key-here
+# Optional second route: the URL of a SearXNG instance managed for Horacio.
+# Keep it private; use HTTPS and configure an access token if the front proxy supports it.
+SEARXNG_BASE_URL=https://your-private-searxng.example
+SEARXNG_AUTH_TOKEN=optional-token-for-your-protected-searxng-proxy
+# Sequential order: free anonymous Mwmbl first; Tavily only if explicitly configured and Mwmbl fails or returns no results.
+# SearXNG stays optional and requires a separately hosted instance.
+SEARCH_PROVIDER_ORDER=mwmbl,tavily,searxng

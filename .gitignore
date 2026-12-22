@@ -1,0 +1,41 @@
+# Android / Gradle
+.gradle/
+.kotlin/
+**/build/
+local.properties
+*.iml
+.idea/
+.externalNativeBuild/
+.cxx/
+captures/
+
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
+.dev.vars
+.dev.vars.*
+!.dev.vars.example
+wrangler-account.json
+.wrangler/
+private/
+*.jks
+*.keystore
+*.p12
+*.pfx
+*.pem
+*.key
+*.p8
+*.log
+
+# Local outputs and archives
+*.apk
+*.aab
+*.hprof
+*.db
+*.sqlite
+*.sqlite3
+*.bak
+*.backup
+.DS_Store
+Thumbs.db

@@ -1,0 +1,19 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "horacio-gateway-demo",
+  "main": "src/index.js",
+  "compatibility_date": "2026-10-24",
+  "ai": {
+    "binding": "AI"
+  },
+  "vars": {
+    "TUTOR_MODEL": "@cf/openai/gpt-oss-20b",
+    "TUTOR_ENABLED": "false"
+  },
+  "vectorize": [
+    {
+      "binding": "MEMORY_VECTORIZE",
+      "index_name": "horacio-memory-semantic-demo"
+    }
+  ]
+}
