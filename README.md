@@ -142,3 +142,17 @@ Detalhes: [docs/SEGURANCA-E-PRIVACIDADE.md](docs/SEGURANCA-E-PRIVACIDADE.md).
 ## Licença
 
 Nenhuma licença de código aberto foi definida para este repositório. A publicação permite visualizar o projeto e estudar sua estrutura, mas não concede automaticamente permissão para redistribuir o código ou os recursos visuais. Definir uma licença exige revisar a titularidade de todos os componentes e dependências.
+
+
+## Validação executada na cópia de portfólio
+
+Validação local em **22/12/2026**:
+
+- Android: Gradle 9.3.1 com JDK 21; tarefas testDebugUnitTest e assembleDebug concluídas com **BUILD SUCCESSFUL** (43 tarefas executadas).
+- Testes Android: **38 aprovados, 0 falhas, 0 erros**.
+- Worker: **12 testes aprovados, 0 falhas** usando o test runner nativo do Node.js.
+- APK debug gerado localmente: aproximadamente 25,4 MB. Ele não foi versionado nem publicado como release.
+
+O build apresentou avisos não fatais sobre dois construtores antigos de Notification e uma diferença de versão do formato XML do SDK. A compilação e os testes concluíram com sucesso; os avisos continuam como itens de manutenção.
+
+Para aprender a navegar no repositório online, veja também o [guia de primeiros passos no GitHub](docs/COMO-NAVEGAR-NO-GITHUB.md).

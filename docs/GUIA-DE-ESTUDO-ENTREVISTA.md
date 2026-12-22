@@ -108,3 +108,15 @@ Não prometa visão, pesquisa, tutor ou memória semântica em tempo real sem an
 - Sétimo: execute os testes e anote o resultado real da sua máquina.
 
 O objetivo é conseguir responder “onde isso acontece no código?” e navegar até o arquivo certo — não decorar um discurso.
+
+
+## 9. Resultado real da validação desta cópia
+
+Em 22/12/2026, a cópia sanitizada de portfólio foi compilada no Windows:
+
+- Gradle: BUILD SUCCESSFUL, 43 tarefas executadas.
+- Testes Android: 38 aprovados, 0 falhas e 0 erros.
+- Worker Cloudflare: 12 aprovados, 0 falhas.
+- APK debug: gerado localmente, aproximadamente 25,4 MB; não foi incluído no Git.
+
+Há avisos não fatais sobre construtores antigos de Notification e a versão do formato XML do SDK. Eles não impediram a compilação ou os testes.
